@@ -287,6 +287,13 @@
                 <implementation-status state="implemented"/>
             </by-component>
         </implemented-requirement>
+        <implemented-requirement uuid="74f5a763-0455-4877-bfd0-0584038d910d" control-id="au-3">
+            <by-component component-uuid="551b9706-d6a4-4d25-8207-f2ccec548b89" uuid="0c01160e-d31e-4598-a627-fd8dc10d8783">
+                <description>
+                    <p>For approval-gated shortlink updates, the SYSTEM1234 application records the execution outcome and the request ID assigned by the approval service.</p>
+                </description>
+            </by-component>
+        </implemented-requirement>
     </control-implementation>
     <back-matter>
         <resource uuid="5e139edd-86aa-4b65-8431-1192bd276658">
