@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<assessment-results xmlns="http://csrc.nist.gov/ns/oscal/1.0" uuid="39eb814d-ea48-4b2e-bafe-95337e97de48">
+    <metadata>
+        <title>IFA SYSTEM1234 Approval Audit Assessment Results</title>
+        <last-modified>2026-12-11T15:00:00Z</last-modified>
+        <version>1.0.0</version>
+        <oscal-version>1.2.3</oscal-version>
+    </metadata>
+    <import-ap href="../../ap/xml/ifa_system1234-approval-audit_assessment-plan.xml"/>
+    <result uuid="7a6ee9f5-c0c2-4b7e-972f-5b41f41a688c">
+        <title>Audit Record for a Sampled Agent Action</title>
+        <description>
+            <p>This synthetic example examines one application audit record for an agent-requested change that a person approved.</p>
+        </description>
+        <start>2026-12-10T15:00:00Z</start>
+        <end>2026-12-10T15:05:00Z</end>
+        <reviewed-controls>
+            <control-selection>
+                <include-control control-id="au-3"/>
+            </control-selection>
+            <control-objective-selection>
+                <include-objective objective-id="au-3_obj.e"/>
+            </control-objective-selection>
+        </reviewed-controls>
+        <observation uuid="c0d823ac-6636-43cb-bb02-e6dc585df34f">
+            <title>The Audit Record Captures the Failed Update</title>
+            <description>
+                <p>The approval service recorded an approval for REQ-0042. The SYSTEM1234 application audit record for the same request recorded a failed update due to a record version conflict.</p>
+            </description>
+            <method>EXAMINE</method>
+            <type>finding</type>
+            <subject subject-uuid="551b9706-d6a4-4d25-8207-f2ccec548b89" type="component"/>
+            <relevant-evidence href="#303d17a8-8602-418c-a438-c6bb7f47fdbf">
+                <description><p>The approval service recorded the human decision.</p></description>
+            </relevant-evidence>
+            <relevant-evidence href="#e8333d49-e3be-416b-8f31-3d58eec65e31">
+                <description><p>The application recorded the execution outcome.</p></description>
+            </relevant-evidence>
+            <collected>2026-12-10T15:01:00Z</collected>
+        </observation>
+        <finding uuid="b4ab851a-6f8c-41c0-90b4-6d174af0bfec">
+            <title>The Sampled Audit Record Satisfies AU-3(e)</title>
+            <description>
+                <p>The application audit record establishes the execution outcome of the sampled event. The assessment is limited to this event and objective.</p>
+            </description>
+            <target type="objective-id" target-id="au-3_obj.e">
+                <status state="satisfied"/>
+            </target>
+            <implementation-statement-uuid>74f5a763-0455-4877-bfd0-0584038d910d</implementation-statement-uuid>
+            <related-observation observation-uuid="c0d823ac-6636-43cb-bb02-e6dc585df34f"/>
+        </finding>
+    </result>
+    <back-matter>
+        <resource uuid="303d17a8-8602-418c-a438-c6bb7f47fdbf">
+            <title>Synthetic Approval Decision</title>
+            <base64 filename="approval-decision.json" media-type="application/json">ewogICJyZXF1ZXN0X2lkIjogIlJFUS0wMDQyIiwKICAicmVjb3JkX2lkIjogIlNIT1JUTElOSy0wMTciLAogICJhY3Rpb24iOiAidXBkYXRlX2Rlc3RpbmF0aW9uIiwKICAic3lzdGVtIjogIklGQSBBcHByb3ZhbCBTZXJ2aWNlIiwKICAiZXZlbnRfdHlwZSI6ICJhcHByb3ZhbF9kZWNpc2lvbiIsCiAgInRpbWVzdGFtcCI6ICIyMDI2LTEyLTEwVDE0OjAwOjAwWiIsCiAgInJlcXVlc3Rlcl9pZCI6ICJzeXN0ZW0xMjM0LWFnZW50IiwKICAicmV2aWV3ZXJfaWQiOiAicmV2aWV3ZXItMDA3IiwKICAiZGVjaXNpb24iOiAiYXBwcm92ZWQiCn0=</base64>
+        </resource>
+        <resource uuid="e8333d49-e3be-416b-8f31-3d58eec65e31">
+            <title>Synthetic Execution Outcome</title>
+            <base64 filename="execution-outcome.json" media-type="application/json">ewogICJyZXF1ZXN0X2lkIjogIlJFUS0wMDQyIiwKICAicmVjb3JkX2lkIjogIlNIT1JUTElOSy0wMTciLAogICJhY3Rpb24iOiAidXBkYXRlX2Rlc3RpbmF0aW9uIiwKICAic3lzdGVtIjogIklGQSBTWVNURU0xMjM0IiwKICAiZXZlbnRfdHlwZSI6ICJleGVjdXRpb25fcmVzdWx0IiwKICAidGltZXN0YW1wIjogIjIwMjYtMTItMTBUMTQ6MDA6MDNaIiwKICAiYWN0b3JfaWQiOiAic3lzdGVtMTIzNC1hZ2VudCIsCiAgIm91dGNvbWUiOiAiZmFpbGVkIiwKICAicmVhc29uIjogInJlY29yZF92ZXJzaW9uX2NvbmZsaWN0Igp9</base64>
+        </resource>
+    </back-matter>
+</assessment-results>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<assessment-plan xmlns="http://csrc.nist.gov/ns/oscal/1.0" uuid="aca5fada-b5f1-419c-85eb-eb05384e0fbf">
+    <metadata>
+        <title>IFA SYSTEM1234 Approval Audit Assessment Plan</title>
+        <last-modified>2026-12-11T15:00:00Z</last-modified>
+        <version>1.0.0</version>
+        <oscal-version>1.2.3</oscal-version>
+    </metadata>
+    <import-ssp href="../../ssp/xml/ifa_ssp.xml"/>
+    <reviewed-controls>
+        <control-selection>
+            <include-control control-id="au-3"/>
+        </control-selection>
+        <control-objective-selection>
+            <include-objective objective-id="au-3_obj.e"/>
+        </control-objective-selection>
+    </reviewed-controls>
+    <assessment-subject type="component">
+        <include-subject subject-uuid="551b9706-d6a4-4d25-8207-f2ccec548b89" type="component"/>
+    </assessment-subject>
+    <task uuid="d8215700-149a-46c1-972d-ff6fa2908ef5" type="action">
+        <title>Examine a Sampled Approval and Execution Record</title>
+        <description>
+            <p>Match the approval and execution records on request ID. Verify that the application audit record captures the execution outcome for the sampled action under AU-3(e).</p>
+        </description>
+    </task>
+</assessment-plan>
