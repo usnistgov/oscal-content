@@ -64618,7 +64618,7 @@
         <title>Logging Syntax</title>
         <param id="sa-15.13_odp.01">
           <prop name="alt-identifier" value="sa-15.13_prm_1"/>
-          <prop name="label" class="sp800-53a" value="SA-15.13_ODP[01]"/>
+          <prop name="label" class="sp800-53a" value="SA-15(13)_ODP[01]"/>
           <label>secure logging format(s)</label>
           <guideline>
             <p>secure logging format(s) are defined;</p>
@@ -64626,7 +64626,7 @@
         </param>
         <param id="sa-15.13_odp.02">
           <prop name="alt-identifier" value="sa-15.13_prm_2"/>
-          <prop name="label" class="sp800-53a" value="SA-15.13_ODP[02]"/>
+          <prop name="label" class="sp800-53a" value="SA-15(13)_ODP[02]"/>
           <label>events types to log</label>
           <guideline>
             <p>events types to log are defined;</p>
@@ -64634,7 +64634,7 @@
         </param>
          <param id="sa-15.13_odp.03">
           <prop name="alt-identifier" value="sa-15.13_prm_3"/>
-          <prop name="label" class="sp800-53a" value="SA-15.13_ODP[03]"/>
+          <prop name="label" class="sp800-53a" value="SA-15(13)_ODP[03]"/>
           <label>level of detail to log</label>
           <guideline>
             <p>level of detail to log is defined;</p>
