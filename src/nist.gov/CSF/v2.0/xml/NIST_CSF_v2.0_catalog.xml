@@ -4382,11 +4382,11 @@
         <resource uuid="3ab41d8a-66e3-4732-ae28-07405dad5127">
             <title>The NIST Cybersecurity Framework 2.0 (PDF)</title>
             <rlink media-type="application/pdf"
-                href="https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.ipd.pdf"/>
+                href="https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"/>
         </resource>
         <resource uuid="0451580b-8ef9-4f52-9182-bc887d6cf369">
             <title>The NIST Cybersecurity Framework 2.0 (DOI link)</title>
-            <rlink media-type="application/pdf" href="https://doi.org/10.6028/NIST.CSWP.29.ipd"/>
+            <rlink media-type="application/pdf" href="https://doi.org/10.6028/NIST.CSWP.29"/>
         </resource>
         <resource uuid="a7f54afa-16cf-4200-a043-85aa554b93e4">
             <title>The NIST Cybersecurity Framework</title>
