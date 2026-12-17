@@ -1,12 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-model schematypens="http://www.w3.org/2001/XMLSchema" type="application/xml" href="https://github.com/usnistgov/OSCAL/releases/download/v1.1.1/oscal_complete_schema.xsd"?>
 <profile xmlns="http://csrc.nist.gov/ns/oscal/1.0"
-         uuid="1c93212c-fd6e-4813-804e-c08899266db0">
+         uuid="583d4471-e719-40a2-bfa4-26824affa35d">
    <metadata>
       <title>Electronic (OSCAL) Version of NIST Special Publication 800-53 Revision 5.2.0 HIGH IMPACT BASELINE</title>
-      <last-modified>2026-10-22T11:30:00.00000-00:00</last-modified>
+      <last-modified>2026-12-17T12:30:00.00000-00:00</last-modified>
       <version>5.2.0</version>
       <oscal-version>1.2.3</oscal-version>
+      <revisions>
+        <revision>
+          <title>Electronic (OSCAL) Version of NIST Special Publication 800-53 Revision 5.1.1 HIGH IMPACT BASELINE</title>
+          <last-modified>2026-10-22T11:30:00.00000-00:00</last-modified>
+          <version>5.2.0</version>
+          <oscal-version>1.2.3</oscal-version>
+          <link rel="version-history" href="#1c93212c-fd6e-4813-804e-c08899266db0"/>
+        </revision>
+      </revisions>
           <role id="creator">
       <title>OSCAL Version Creator</title>
     </role>
