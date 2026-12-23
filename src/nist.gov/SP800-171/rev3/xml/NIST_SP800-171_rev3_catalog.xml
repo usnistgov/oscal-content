@@ -488,12 +488,12 @@
             <part id="assessment-objective_DS-A.03.01.02.01" name="assessment-objective">
                 <p>approved authorizations for logical access to CUI are enforced in accordance with
                     applicable access control policies.</p>
-                <link href="#SR-03.01.02" rel="assessment-for" />
+                <link href="#statement_03.01.02" rel="assessment-for" />
             </part>
             <part id="assessment-objective_DS-A.03.01.02.02" name="assessment-objective">
                 <p>approved authorizations for logical access to system resources are enforced in
                     accordance with applicable access control policies.</p>
-                <link href="#SR-03.01.02" rel="assessment-for" />
+                <link href="#statement_03.01.02" rel="assessment-for" />
             </part>
             <part id="E-03.01.02_assessment-method_examine" name="assessment-method">
                 <prop name="method" ns="http://csrc.nist.gov/ns/rmf" value="EXAMINE" />
@@ -574,12 +574,12 @@
             <part id="assessment-objective_DS-A.03.01.03.01" name="assessment-objective">
                 <p>approved authorizations are enforced for controlling the flow of CUI within the
                     system.</p>
-                <link href="#SR-03.01.03" rel="assessment-for" />
+                <link href="#statement_03.01.03" rel="assessment-for" />
             </part>
             <part id="assessment-objective_DS-A.03.01.03.02" name="assessment-objective">
                 <p>approved authorizations are enforced for controlling the flow of CUI between
                     connected systems.</p>
-                <link href="#SR-03.01.03" rel="assessment-for" />
+                <link href="#statement_03.01.03" rel="assessment-for" />
             </part>
             <part id="E-03.01.03_assessment-method_examine" name="assessment-method">
                 <prop name="method" ns="http://csrc.nist.gov/ns/rmf" value="EXAMINE" />
@@ -1114,7 +1114,7 @@
             <part id="assessment-objective_DS-A.03.01.09" name="assessment-objective">
                 <p>a system use notification message with privacy and security notices consistent
                     with applicable CUI rules is displayed before granting access to the system.</p>
-                <link href="#SR-03.01.09" rel="assessment-for" />
+                <link href="#statement_03.01.09" rel="assessment-for" />
             </part>
             <part id="E-03.01.09_assessment-method_examine" name="assessment-method">
                 <prop name="method" ns="http://csrc.nist.gov/ns/rmf" value="EXAMINE" />
@@ -1285,7 +1285,7 @@
             <part id="assessment-objective_DS-A.03.01.11" name="assessment-objective">
                 <p>a user session is terminated automatically after <insert type="param"
                         id-ref="A.03.01.11.ODP.01" />.</p>
-                <link href="#SR-03.01.11" rel="assessment-for" />
+                <link href="#statement_03.01.11" rel="assessment-for" />
             </part>
             <part id="E-03.01.11_assessment-method_examine" name="assessment-method">
                 <prop name="method" ns="http://csrc.nist.gov/ns/rmf" value="EXAMINE" />
@@ -3425,28 +3425,28 @@
             <part id="assessment-objective_DS-A.03.04.05.01" name="assessment-objective">
                 <p>physical access restrictions associated with changes to the system are defined
                     and documented.</p>
-                <link href="#SR-03.04.05" rel="assessment-for" />
+                <link href="#statement_03.04.05" rel="assessment-for" />
             </part>
             <part id="assessment-objective_DS-A.03.04.05.02" name="assessment-objective">
                 <p>physical access restrictions associated with changes to the system are approved.</p>
-                <link href="#SR-03.04.05" rel="assessment-for" />
+                <link href="#statement_03.04.05" rel="assessment-for" />
             </part>
             <part id="assessment-objective_DS-A.03.04.05.03" name="assessment-objective">
                 <p>physical access restrictions associated with changes to the system are enforced.</p>
-                <link href="#SR-03.04.05" rel="assessment-for" />
+                <link href="#statement_03.04.05" rel="assessment-for" />
             </part>
             <part id="assessment-objective_DS-A.03.04.05.04" name="assessment-objective">
                 <p>logical access restrictions associated with changes to the system are defined and
                     documented.</p>
-                <link href="#SR-03.04.05" rel="assessment-for" />
+                <link href="#statement_03.04.05" rel="assessment-for" />
             </part>
             <part id="assessment-objective_DS-A.03.04.05.05" name="assessment-objective">
                 <p>logical access restrictions associated with changes to the system are approved.</p>
-                <link href="#SR-03.04.05" rel="assessment-for" />
+                <link href="#statement_03.04.05" rel="assessment-for" />
             </part>
             <part id="assessment-objective_DS-A.03.04.05.06" name="assessment-objective">
                 <p>logical access restrictions associated with changes to the system are enforced.</p>
-                <link href="#SR-03.04.05" rel="assessment-for" />
+                <link href="#statement_03.04.05" rel="assessment-for" />
             </part>
             <part id="E-03.04.05_assessment-method_examine" name="assessment-method">
                 <prop name="method" ns="http://csrc.nist.gov/ns/rmf" value="EXAMINE" />
@@ -4232,12 +4232,12 @@
             <part id="assessment-objective_DS-A.03.05.02.02" name="assessment-objective">
                 <p><insert type="param" id-ref="A.03.05.02.ODP.01" /> are authenticated before
                     establishing a system connection.</p>
-                <link href="#SR-03.05.02" rel="assessment-for" />
+                <link href="#statement_03.05.02" rel="assessment-for" />
             </part>
             <part id="assessment-objective_DS-A.03.05.02.01" name="assessment-objective">
                 <p><insert type="param" id-ref="A.03.05.02.ODP.01" /> are uniquely identified before
                     establishing a system connection.</p>
-                <link href="#SR-03.05.02" rel="assessment-for" />
+                <link href="#statement_03.05.02" rel="assessment-for" />
             </part>
             <part id="E-03.05.02_assessment-method_examine" name="assessment-method">
                 <prop name="method" ns="http://csrc.nist.gov/ns/rmf" value="EXAMINE" />
@@ -4294,11 +4294,11 @@
             </part>
             <part id="assessment-objective_DS-A.03.05.03.01" name="assessment-objective">
                 <p>multi-factor authentication for access to privileged accounts is implemented.</p>
-                <link href="#SR-03.05.03" rel="assessment-for" />
+                <link href="#statement_03.05.03" rel="assessment-for" />
             </part>
             <part id="assessment-objective_DS-A.03.05.03.02" name="assessment-objective">
                 <p>multi-factor authentication for access to non-privileged accounts is implemented.</p>
-                <link href="#SR-03.05.03" rel="assessment-for" />
+                <link href="#statement_03.05.03" rel="assessment-for" />
             </part>
             <part id="E-03.05.03_assessment-method_examine" name="assessment-method">
                 <prop name="method" ns="http://csrc.nist.gov/ns/rmf" value="EXAMINE" />
@@ -4350,12 +4350,12 @@
             <part id="assessment-objective_DS-A.03.05.04.01" name="assessment-objective">
                 <p>replay-resistant authentication mechanisms for access to privileged accounts are
                     implemented.</p>
-                <link href="#SR-03.05.04" rel="assessment-for" />
+                <link href="#statement_03.05.04" rel="assessment-for" />
             </part>
             <part id="assessment-objective_DS-A.03.05.04.02" name="assessment-objective">
                 <p>replay-resistant authentication mechanisms for access to non-privileged accounts
                     are implemented.</p>
-                <link href="#SR-03.05.04" rel="assessment-for" />
+                <link href="#statement_03.05.04" rel="assessment-for" />
             </part>
             <part id="E-03.05.04_assessment-method_examine" name="assessment-method">
                 <prop name="method" ns="http://csrc.nist.gov/ns/rmf" value="EXAMINE" />
@@ -4688,7 +4688,7 @@
             <part id="assessment-objective_DS-A.03.05.11" name="assessment-objective">
                 <p>feedback of authentication information during the authentication process is
                     obscured.</p>
-                <link href="#SR-03.05.11" rel="assessment-for" />
+                <link href="#statement_03.05.11" rel="assessment-for" />
             </part>
             <part id="E-03.05.11_assessment-method_examine" name="assessment-method">
                 <prop name="method" ns="http://csrc.nist.gov/ns/rmf" value="EXAMINE" />
@@ -4923,27 +4923,27 @@
             <part id="assessment-objective_DS-A.03.06.01.01" name="assessment-objective">
                 <p>an incident-handling capability that is consistent with the incident response
                     plan is implemented.</p>
-                <link href="#SR-03.06.01" rel="assessment-for" />
+                <link href="#statement_03.06.01" rel="assessment-for" />
             </part>
             <part id="assessment-objective_DS-A.03.06.01.02" name="assessment-objective">
                 <p>the incident handling capability includes preparation.</p>
-                <link href="#SR-03.06.01" rel="assessment-for" />
+                <link href="#statement_03.06.01" rel="assessment-for" />
             </part>
             <part id="assessment-objective_DS-A.03.06.01.03" name="assessment-objective">
                 <p>the incident handling capability includes detection and analysis.</p>
-                <link href="#SR-03.06.01" rel="assessment-for" />
+                <link href="#statement_03.06.01" rel="assessment-for" />
             </part>
             <part id="assessment-objective_DS-A.03.06.01.04" name="assessment-objective">
                 <p>the incident handling capability includes containment.</p>
-                <link href="#SR-03.06.01" rel="assessment-for" />
+                <link href="#statement_03.06.01" rel="assessment-for" />
             </part>
             <part id="assessment-objective_DS-A.03.06.01.05" name="assessment-objective">
                 <p>the incident handling capability includes eradication.</p>
-                <link href="#SR-03.06.01" rel="assessment-for" />
+                <link href="#statement_03.06.01" rel="assessment-for" />
             </part>
             <part id="assessment-objective_DS-A.03.06.01.06" name="assessment-objective">
                 <p>the incident handling capability includes recovery.</p>
-                <link href="#SR-03.06.01" rel="assessment-for" />
+                <link href="#statement_03.06.01" rel="assessment-for" />
             </part>
             <part id="E-03.06.01_assessment-method_examine" name="assessment-method">
                 <prop name="method" ns="http://csrc.nist.gov/ns/rmf" value="EXAMINE" />
@@ -5137,7 +5137,7 @@
             <part id="assessment-objective_DS-A.03.06.03" name="assessment-objective">
                 <p>the effectiveness of the incident response capability is tested <insert
                         type="param" id-ref="A.03.06.03.ODP.01" />.</p>
-                <link href="#SR-03.06.03" rel="assessment-for" />
+                <link href="#statement_03.06.03" rel="assessment-for" />
             </part>
             <part id="E-03.06.03_assessment-method_examine" name="assessment-method">
                 <prop name="method" ns="http://csrc.nist.gov/ns/rmf" value="EXAMINE" />
@@ -5803,11 +5803,11 @@
             </part>
             <part id="assessment-objective_DS-A.03.08.01.01" name="assessment-objective">
                 <p>system media that contain CUI are physically controlled.</p>
-                <link href="#SR-03.08.01" rel="assessment-for" />
+                <link href="#statement_03.08.01" rel="assessment-for" />
             </part>
             <part id="assessment-objective_DS-A.03.08.01.02" name="assessment-objective">
                 <p>system media that contain CUI are securely stored.</p>
-                <link href="#SR-03.08.01" rel="assessment-for" />
+                <link href="#statement_03.08.01" rel="assessment-for" />
             </part>
             <part id="E-03.08.01_assessment-method_examine" name="assessment-method">
                 <prop name="method" ns="http://csrc.nist.gov/ns/rmf" value="EXAMINE" />
@@ -5858,7 +5858,7 @@
             </part>
             <part id="assessment-objective_DS-A.03.08.02" name="assessment-objective">
                 <p>access to CUI on system media is restricted to authorized personnel or roles.</p>
-                <link href="#SR-03.08.02" rel="assessment-for" />
+                <link href="#statement_03.08.02" rel="assessment-for" />
             </part>
             <part id="E-03.08.02_assessment-method_examine" name="assessment-method">
                 <prop name="method" ns="http://csrc.nist.gov/ns/rmf" value="EXAMINE" />
@@ -5914,7 +5914,7 @@
             <part id="assessment-objective_DS-A.03.08.03" name="assessment-objective">
                 <p>system media that contain CUI are sanitized prior to disposal, release out of
                     organizational control, or release for reuse.</p>
-                <link href="#SR-03.08.03" rel="assessment-for" />
+                <link href="#statement_03.08.03" rel="assessment-for" />
             </part>
             <part id="E-03.08.03_assessment-method_examine" name="assessment-method">
                 <prop name="method" ns="http://csrc.nist.gov/ns/rmf" value="EXAMINE" />
@@ -5969,15 +5969,15 @@
             </part>
             <part id="assessment-objective_DS-A.03.08.04.01" name="assessment-objective">
                 <p>system media that contain CUI are marked to indicate distribution limitations.</p>
-                <link href="#SR-03.08.04" rel="assessment-for" />
+                <link href="#statement_03.08.04" rel="assessment-for" />
             </part>
             <part id="assessment-objective_DS-A.03.08.04.02" name="assessment-objective">
                 <p>system media that contain CUI are marked to indicate handling caveats.</p>
-                <link href="#SR-03.08.04" rel="assessment-for" />
+                <link href="#statement_03.08.04" rel="assessment-for" />
             </part>
             <part id="assessment-objective_DS-A.03.08.04.03" name="assessment-objective">
                 <p>system media that contain CUI are marked to indicate applicable CUI markings.</p>
-                <link href="#SR-03.08.04" rel="assessment-for" />
+                <link href="#statement_03.08.04" rel="assessment-for" />
             </part>
             <part id="E-03.08.04_assessment-method_examine" name="assessment-method">
                 <prop name="method" ns="http://csrc.nist.gov/ns/rmf" value="EXAMINE" />
@@ -6957,7 +6957,7 @@
             <part id="assessment-objective_DS-A.03.10.08" name="assessment-objective">
                 <p>physical access to system distribution and transmission lines within
                     organizational facilities is controlled.</p>
-                <link href="#SR-03.10.08" rel="assessment-for" />
+                <link href="#statement_03.10.08" rel="assessment-for" />
             </part>
             <part id="E-03.10.08_assessment-method_examine" name="assessment-method">
                 <prop name="method" ns="http://csrc.nist.gov/ns/rmf" value="EXAMINE" />
@@ -7277,15 +7277,15 @@
             </part>
             <part id="assessment-objective_DS-A.03.11.04.01" name="assessment-objective">
                 <p>findings from security assessments are responded to.</p>
-                <link href="#SR-03.11.04" rel="assessment-for" />
+                <link href="#statement_03.11.04" rel="assessment-for" />
             </part>
             <part id="assessment-objective_DS-A.03.11.04.02" name="assessment-objective">
                 <p>findings from security monitoring are responded to.</p>
-                <link href="#SR-03.11.04" rel="assessment-for" />
+                <link href="#statement_03.11.04" rel="assessment-for" />
             </part>
             <part id="assessment-objective_DS-A.03.11.04.03" name="assessment-objective">
                 <p>findings from security audits are responded to.</p>
-                <link href="#SR-03.11.04" rel="assessment-for" />
+                <link href="#statement_03.11.04" rel="assessment-for" />
             </part>
             <part id="E-03.11.04_assessment-method_examine" name="assessment-method">
                 <prop name="method" ns="http://csrc.nist.gov/ns/rmf" value="EXAMINE" />
@@ -7359,7 +7359,7 @@
                 <p>the security requirements for the system and its environment of operation are
                     assessed <insert type="param" id-ref="A.03.12.01.ODP.01" /> to determine if the
                     requirements have been satisfied.</p>
-                <link href="#SR-03.12.01" rel="assessment-for" />
+                <link href="#statement_03.12.01" rel="assessment-for" />
             </part>
             <part id="E-03.12.01_assessment-method_examine" name="assessment-method">
                 <prop name="method" ns="http://csrc.nist.gov/ns/rmf" value="EXAMINE" />
@@ -7511,19 +7511,19 @@
             </part>
             <part id="assessment-objective_DS-A.03.12.03.01" name="assessment-objective">
                 <p>a system-level continuous monitoring strategy is developed.</p>
-                <link href="#SR-03.12.03" rel="assessment-for" />
+                <link href="#statement_03.12.03" rel="assessment-for" />
             </part>
             <part id="assessment-objective_DS-A.03.12.03.02" name="assessment-objective">
                 <p>a system-level continuous monitoring strategy is implemented.</p>
-                <link href="#SR-03.12.03" rel="assessment-for" />
+                <link href="#statement_03.12.03" rel="assessment-for" />
             </part>
             <part id="assessment-objective_DS-A.03.12.03.03" name="assessment-objective">
                 <p>ongoing monitoring is included in the continuous monitoring strategy.</p>
-                <link href="#SR-03.12.03" rel="assessment-for" />
+                <link href="#statement_03.12.03" rel="assessment-for" />
             </part>
             <part id="assessment-objective_DS-A.03.12.03.04" name="assessment-objective">
                 <p>security assessments are included in the continuous monitoring strategy.</p>
-                <link href="#SR-03.12.03" rel="assessment-for" />
+                <link href="#statement_03.12.03" rel="assessment-for" />
             </part>
             <part id="E-03.12.03_assessment-method_examine" name="assessment-method">
                 <prop name="method" ns="http://csrc.nist.gov/ns/rmf" value="EXAMINE" />
@@ -7845,11 +7845,11 @@
             </part>
             <part id="assessment-objective_DS-A.03.13.04.01" name="assessment-objective">
                 <p>unauthorized information transfer via shared system resources is prevented.</p>
-                <link href="#SR-03.13.04" rel="assessment-for" />
+                <link href="#statement_03.13.04" rel="assessment-for" />
             </part>
             <part id="assessment-objective_DS-A.03.13.04.02" name="assessment-objective">
                 <p>unintended information transfer via shared system resources is prevented.</p>
-                <link href="#SR-03.13.04" rel="assessment-for" />
+                <link href="#statement_03.13.04" rel="assessment-for" />
             </part>
             <part id="E-03.13.04_assessment-method_examine" name="assessment-method">
                 <prop name="method" ns="http://csrc.nist.gov/ns/rmf" value="EXAMINE" />
@@ -7906,11 +7906,11 @@
             </part>
             <part id="assessment-objective_DS-A.03.13.06.01" name="assessment-objective">
                 <p>network communications traffic is denied by default.</p>
-                <link href="#SR-03.13.06" rel="assessment-for" />
+                <link href="#statement_03.13.06" rel="assessment-for" />
             </part>
             <part id="assessment-objective_DS-A.03.13.06.02" name="assessment-objective">
                 <p>network communications traffic is allowed by exception.</p>
-                <link href="#SR-03.13.06" rel="assessment-for" />
+                <link href="#statement_03.13.06" rel="assessment-for" />
             </part>
             <part id="E-03.13.06_assessment-method_examine" name="assessment-method">
                 <prop name="method" ns="http://csrc.nist.gov/ns/rmf" value="EXAMINE" />
@@ -7996,12 +7996,12 @@
             <part id="assessment-objective_DS-A.03.13.08.01" name="assessment-objective">
                 <p>cryptographic mechanisms are implemented to prevent the unauthorized disclosure
                     of CUI during transmission.</p>
-                <link href="#SR-03.13.08" rel="assessment-for" />
+                <link href="#statement_03.13.08" rel="assessment-for" />
             </part>
             <part id="assessment-objective_DS-A.03.13.08.02" name="assessment-objective">
                 <p>cryptographic mechanisms are implemented to prevent the unauthorized disclosure
                     of CUI while in storage.</p>
-                <link href="#SR-03.13.08" rel="assessment-for" />
+                <link href="#statement_03.13.08" rel="assessment-for" />
             </part>
             <part id="E-03.13.08_assessment-method_examine" name="assessment-method">
                 <prop name="method" ns="http://csrc.nist.gov/ns/rmf" value="EXAMINE" />
@@ -8073,7 +8073,7 @@
                 <p>the network connection associated with a communications session is terminated at
                     the end of the session or after <insert type="param" id-ref="A.03.13.09.ODP.01" />
                     of inactivity.</p>
-                <link href="#SR-03.13.09" rel="assessment-for" />
+                <link href="#statement_03.13.09" rel="assessment-for" />
             </part>
             <part id="E-03.13.09_assessment-method_examine" name="assessment-method">
                 <prop name="method" ns="http://csrc.nist.gov/ns/rmf" value="EXAMINE" />
@@ -8145,12 +8145,12 @@
             <part id="assessment-objective_DS-A.03.13.10.01" name="assessment-objective">
                 <p>cryptographic keys are established in the system in accordance with the following
                     key management requirements: <insert type="param" id-ref="A.03.13.10.ODP.01" />.</p>
-                <link href="#SR-03.13.10" rel="assessment-for" />
+                <link href="#statement_03.13.10" rel="assessment-for" />
             </part>
             <part id="assessment-objective_DS-A.03.13.10.02" name="assessment-objective">
                 <p>cryptographic keys are managed in the system in accordance with the following key
                     management requirements: <insert type="param" id-ref="A.03.13.10.ODP.01" />.</p>
-                <link href="#SR-03.13.10" rel="assessment-for" />
+                <link href="#statement_03.13.10" rel="assessment-for" />
             </part>
             <part id="E-03.13.10_assessment-method_examine" name="assessment-method">
                 <prop name="method" ns="http://csrc.nist.gov/ns/rmf" value="EXAMINE" />
@@ -8211,7 +8211,7 @@
             <part id="assessment-objective_DS-A.03.13.11" name="assessment-objective">
                 <p>the following types of cryptography are implemented to protect the
                     confidentiality of CUI: <insert type="param" id-ref="A.03.13.11.ODP.01" />.</p>
-                <link href="#SR-03.13.11" rel="assessment-for" />
+                <link href="#statement_03.13.11" rel="assessment-for" />
             </part>
             <part id="E-03.13.11_assessment-method_examine" name="assessment-method">
                 <prop name="method" ns="http://csrc.nist.gov/ns/rmf" value="EXAMINE" />
@@ -8434,7 +8434,7 @@
             </part>
             <part id="assessment-objective_DS-A.03.13.15" name="assessment-objective">
                 <p>the authenticity of communications sessions is protected.</p>
-                <link href="#SR-03.13.15" rel="assessment-for" />
+                <link href="#statement_03.13.15" rel="assessment-for" />
             </part>
             <part id="E-03.13.15_assessment-method_examine" name="assessment-method">
                 <prop name="method" ns="http://csrc.nist.gov/ns/rmf" value="EXAMINE" />
@@ -8956,25 +8956,25 @@
                 <p>CUI within the system is managed in accordance with applicable laws, Executive
                     Orders, directives, regulations, policies, standards, guidelines, and
                     operational requirements.</p>
-                <link href="#SR-03.14.08" rel="assessment-for" />
+                <link href="#statement_03.14.08" rel="assessment-for" />
             </part>
             <part id="assessment-objective_DS-A.03.14.08.02" name="assessment-objective">
                 <p>CUI within the system is retained in accordance with applicable laws, Executive
                     Orders, directives, regulations, policies, standards, guidelines, and
                     operational requirements.</p>
-                <link href="#SR-03.14.08" rel="assessment-for" />
+                <link href="#statement_03.14.08" rel="assessment-for" />
             </part>
             <part id="assessment-objective_DS-A.03.14.08.03" name="assessment-objective">
                 <p>CUI output from the system is managed in accordance with applicable laws,
                     Executive Orders, directives, regulations, policies, standards, guidelines, and
                     operational requirements.</p>
-                <link href="#SR-03.14.08" rel="assessment-for" />
+                <link href="#statement_03.14.08" rel="assessment-for" />
             </part>
             <part id="assessment-objective_DS-A.03.14.08.04" name="assessment-objective">
                 <p>CUI output from the system is retained in accordance with applicable laws,
                     Executive Orders, directives, regulations, policies, standards, guidelines, and
                     operational requirements.</p>
-                <link href="#SR-03.14.08" rel="assessment-for" />
+                <link href="#statement_03.14.08" rel="assessment-for" />
             </part>
             <part id="E-03.14.08_assessment-method_examine" name="assessment-method">
                 <prop name="method" ns="http://csrc.nist.gov/ns/rmf" value="EXAMINE" />
@@ -9439,7 +9439,7 @@
             <part id="assessment-objective_DS-A.03.16.01" name="assessment-objective">
                 <p><insert type="param" id-ref="A.03.16.01.ODP.01" /> are applied to the development
                     or modification of the system and system components.</p>
-                <link href="#SR-03.16.01" rel="assessment-for" />
+                <link href="#statement_03.16.01" rel="assessment-for" />
             </part>
             <part id="E-03.16.01_assessment-method_examine" name="assessment-method">
                 <prop name="method" ns="http://csrc.nist.gov/ns/rmf" value="EXAMINE" />
@@ -9866,32 +9866,32 @@
             <part id="assessment-objective_DS-A.03.17.02.01" name="assessment-objective">
                 <p>acquisition strategies, contract tools, and procurement methods are developed to
                     identify supply chain risks.</p>
-                <link href="#SR-03.17.02" rel="assessment-for" />
+                <link href="#statement_03.17.02" rel="assessment-for" />
             </part>
             <part id="assessment-objective_DS-A.03.17.02.02" name="assessment-objective">
                 <p>acquisition strategies, contract tools, and procurement methods are developed to
                     protect against supply chain risks.</p>
-                <link href="#SR-03.17.02" rel="assessment-for" />
+                <link href="#statement_03.17.02" rel="assessment-for" />
             </part>
             <part id="assessment-objective_DS-A.03.17.02.03" name="assessment-objective">
                 <p>acquisition strategies, contract tools, and procurement methods are developed to
                     mitigate supply chain risks.</p>
-                <link href="#SR-03.17.02" rel="assessment-for" />
+                <link href="#statement_03.17.02" rel="assessment-for" />
             </part>
             <part id="assessment-objective_DS-A.03.17.02.04" name="assessment-objective">
                 <p>acquisition strategies, contract tools, and procurement methods are implemented
                     to identify supply chain risks.</p>
-                <link href="#SR-03.17.02" rel="assessment-for" />
+                <link href="#statement_03.17.02" rel="assessment-for" />
             </part>
             <part id="assessment-objective_DS-A.03.17.02.05" name="assessment-objective">
                 <p>acquisition strategies, contract tools, and procurement methods are implemented
                     to protect against supply chain risks.</p>
-                <link href="#SR-03.17.02" rel="assessment-for" />
+                <link href="#statement_03.17.02" rel="assessment-for" />
             </part>
             <part id="assessment-objective_DS-A.03.17.02.06" name="assessment-objective">
                 <p>acquisition strategies, contract tools, and procurement methods are implemented
                     to mitigate supply chain risks.</p>
-                <link href="#SR-03.17.02" rel="assessment-for" />
+                <link href="#statement_03.17.02" rel="assessment-for" />
             </part>
             <part id="E-03.17.02_assessment-method_examine" name="assessment-method">
                 <prop name="method" ns="http://csrc.nist.gov/ns/rmf" value="EXAMINE" />
