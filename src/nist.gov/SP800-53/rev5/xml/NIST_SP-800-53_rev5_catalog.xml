@@ -52099,7 +52099,6 @@
       <link rel="related" href="#pl-4"/>
       <link rel="related" href="#ps-2"/>
       <link rel="related" href="#ps-3"/>
-      <link rel="related" href="#ps-6"/>
       <link rel="related" href="#ps-7"/>
       <link rel="related" href="#ps-8"/>
       <link rel="related" href="#sa-21"/>
@@ -73246,7 +73245,7 @@
         <prop ns="http://csrc.nist.gov/ns/rmf" name="contributes-to-assurance" value="true"/>
         <link rel="required" href="#sc-30"/>
         <part name="statement" id="sc-30.3_smt">
-          <p>Change the location of <insert type="param" id-ref="sc-30.03_odp.01"/> <insert type="param" id-ref="sc-30.03_odp.02"/>].</p>
+          <p>Change the location of <insert type="param" id-ref="sc-30.03_odp.01"/> <insert type="param" id-ref="sc-30.03_odp.02"/>.</p>
         </part>
         <part name="guidance" id="sc-30.3_gdn">
           <p>Adversaries target critical mission and business functions and the systems that support those mission and business functions while also trying to minimize the exposure of their existence and tradecraft. The static, homogeneous, and deterministic nature of organizational systems targeted by adversaries make such systems more susceptible to attacks with less adversary cost and effort to be successful. Changing processing and storage locations (also referred to as moving target defense) addresses the advanced persistent threat using techniques such as virtualization, distributed processing, and replication. This enables organizations to relocate the system components (i.e., processing, storage) that support critical mission and business functions. Changing the locations of processing activities and/or storage sites introduces a degree of uncertainty into the targeting activities of adversaries. The targeting uncertainty increases the work factor of adversaries and makes compromises or breaches of the organizational systems more difficult and time-consuming. It also increases the chances that adversaries may inadvertently disclose certain aspects of their tradecraft while attempting to locate critical organizational resources.</p>
@@ -81582,9 +81581,9 @@
         <param id="si-07.12_odp">
           <prop name="alt-identifier" value="si-7.12_prm_1"/>
           <prop name="label" class="sp800-53a" value="SI-07(12)_ODP"/>
-          <label>user-installed software</label>
+          <label>software</label>
           <guideline>
-            <p>user-installed software requiring integrity verification prior to execution is defined;</p>
+            <p>software requiring integrity verification prior to execution is defined;</p>
           </guideline>
         </param>
         <prop name="label" class="zero-padded" value="SI-07(12)"/>
@@ -81599,10 +81598,10 @@
         <link rel="related" href="#cm-11"/>
         <link rel="reference" href="#fe209006-bfd4-4033-a79a-9fee1adaf372"/>
         <part name="statement" id="si-7.12_smt">
-          <p>Require that the integrity of the following user-installed software be verified prior to execution: <insert type="param" id-ref="si-07.12_odp"/>.</p>
+          <p>Require that the integrity of the following software be verified prior to execution: <insert type="param" id-ref="si-07.12_odp"/>.</p>
         </part>
         <part name="guidance" id="si-7.12_gdn">
-          <p>Organizations verify the integrity of user-installed software prior to execution to reduce the likelihood of executing malicious code or programs that contains errors from unauthorized modifications. Organizations consider the source of the software, ensuring the software and updates come from authorized sources and/or sites, and the practicality of approaches to verifying software integrity, including the availability of trustworthy checksums from software developers and vendors.</p>
+          <p>Organizations verify the integrity of software prior to execution to reduce the likelihood of executing malicious code or programs that contains errors from unauthorized modifications. Organizations consider the source of the software, ensuring the software and updates come from authorized sources and/or sites, and the practicality of approaches to verifying software integrity, including the availability of trustworthy checksums from software developers and vendors.</p>
         </part>
         <part id="si-7.12_obj" name="assessment-objective">
           <prop name="label" class="sp800-53a" value="SI-07(12)"/>
@@ -81637,7 +81636,7 @@
           <prop name="label" class="sp800-53a" value="SI-07(12)-Test"/>
           <part name="assessment-objects">
             <p>Software, firmware, and information integrity verification tools</p>
-            <p>mechanisms supporting and/or implementing verification of the integrity of user-installed software prior to execution</p>
+            <p>mechanisms supporting and/or implementing verification of the integrity of software prior to execution</p>
           </part>
         </part>
       </control>
