@@ -1450,19 +1450,19 @@
             <title>03.01.13</title>
             <prop name="sort-id" value="03.01.13" />
             <prop name="status" value="withdrawn" />
-            <link href="03.13.08" rel="addressed_by" />
+            <link href="#SP_800_171_03.13.08" rel="addressed_by" />
         </control>
         <control id="SP_800_171_03.01.14" class="requirement">
             <title>03.01.14</title>
             <prop name="sort-id" value="03.01.14" />
             <prop name="status" value="withdrawn" />
-            <link href="03.01.12" rel="incorporated_into" />
+            <link href="#SP_800_171_03.01.12" rel="incorporated_into" />
         </control>
         <control id="SP_800_171_03.01.15" class="requirement">
             <title>03.01.15</title>
             <prop name="sort-id" value="03.01.15" />
             <prop name="status" value="withdrawn" />
-            <link href="03.01.12" rel="incorporated_into" />
+            <link href="#SP_800_171_03.01.12" rel="incorporated_into" />
         </control>
         <control id="SP_800_171_03.01.16" class="requirement">
             <title>Wireless Access</title>
@@ -1587,7 +1587,7 @@
             <title>03.01.17</title>
             <prop name="sort-id" value="03.01.17" />
             <prop name="status" value="withdrawn" />
-            <link href="03.01.16" rel="incorporated_into" />
+            <link href="#SP_800_171_03.01.16" rel="incorporated_into" />
         </control>
         <control id="SP_800_171_03.01.18" class="requirement">
             <title>Access Control for Mobile Devices</title>
@@ -1707,7 +1707,7 @@
             <title>03.01.19</title>
             <prop name="sort-id" value="03.01.19" />
             <prop name="status" value="withdrawn" />
-            <link href="03.01.18" rel="incorporated_into" />
+            <link href="#SP_800_171_03.01.18" rel="incorporated_into" />
         </control>
         <control id="SP_800_171_03.01.20" class="requirement">
             <title>Use of External Systems</title>
@@ -1846,7 +1846,7 @@
             <title>03.01.21</title>
             <prop name="sort-id" value="03.01.21" />
             <prop name="status" value="withdrawn" />
-            <link href="03.01.20" rel="incorporated_into" />
+            <link href="#SP_800_171_03.01.20" rel="incorporated_into" />
         </control>
         <control id="SP_800_171_03.01.22" class="requirement">
             <title>Publicly Accessible Content</title>
@@ -2241,7 +2241,7 @@
             <title>03.02.03</title>
             <prop name="sort-id" value="03.02.03" />
             <prop name="status" value="withdrawn" />
-            <link href="03.02.01" rel="incorporated_into" />
+            <link href="#SP_800_171_03.02.01" rel="incorporated_into" />
         </control>
     </group>
     <group id="SP_800_171_03.03" class="family">
@@ -2988,7 +2988,7 @@
             <title>03.03.09</title>
             <prop name="sort-id" value="03.03.09" />
             <prop name="status" value="withdrawn" />
-            <link href="03.03.08" rel="incorporated_into" />
+            <link href="#SP_800_171_03.03.08" rel="incorporated_into" />
         </control>
     </group>
     <group id="SP_800_171_03.04" class="family">
@@ -3681,8 +3681,8 @@
             <title>03.04.07</title>
             <prop name="sort-id" value="03.04.07" />
             <prop name="status" value="withdrawn" />
-            <link href="03.04.06" rel="incorporated_into" />
-            <link href="03.04.08" rel="incorporated_into" />
+            <link href="#SP_800_171_03.04.06" rel="incorporated_into" />
+            <link href="#SP_800_171_03.04.08" rel="incorporated_into" />
         </control>
         <control id="SP_800_171_03.04.08" class="requirement">
             <title>Authorized Software – Allow by Exception</title>
@@ -3792,11 +3792,11 @@
             <title>03.04.09</title>
             <prop name="sort-id" value="03.04.09" />
             <prop name="status" value="withdrawn" />
-            <link href="03.01.05" rel="addressed_by" />
-            <link href="03.01.06" rel="addressed_by" />
-            <link href="03.01.07" rel="addressed_by" />
-            <link href="03.04.08" rel="addressed_by" />
-            <link href="03.12.03" rel="addressed_by" />
+            <link href="#SP_800_171_03.01.05" rel="addressed_by" />
+            <link href="#SP_800_171_03.01.06" rel="addressed_by" />
+            <link href="#SP_800_171_03.01.07" rel="addressed_by" />
+            <link href="#SP_800_171_03.04.08" rel="addressed_by" />
+            <link href="#SP_800_171_03.12.03" rel="addressed_by" />
         </control>
         <control id="SP_800_171_03.04.10" class="requirement">
             <title>System Component Inventory</title>
@@ -4664,7 +4664,7 @@
             <title>03.05.10</title>
             <prop name="sort-id" value="03.05.10" />
             <prop name="status" value="withdrawn" />
-            <link href="03.05.07" rel="incorporated_into" />
+            <link href="#SP_800_171_03.05.07" rel="incorporated_into" />
         </control>
         <control id="SP_800_171_03.05.11" class="requirement">
             <title>Authentication Feedback</title>
@@ -5468,14 +5468,14 @@
             <title>03.07.02</title>
             <prop name="sort-id" value="03.07.02" />
             <prop name="status" value="withdrawn" />
-            <link href="03.07.04" rel="incorporated_into" />
-            <link href="03.07.06" rel="incorporated_into" />
+            <link href="#SP_800_171_03.07.04" rel="incorporated_into" />
+            <link href="#SP_800_171_03.07.06" rel="incorporated_into" />
         </control>
         <control id="SP_800_171_03.07.03" class="requirement">
             <title>03.07.03</title>
             <prop name="sort-id" value="03.07.03" />
             <prop name="status" value="withdrawn" />
-            <link href="03.08.03" rel="incorporated_into" />
+            <link href="#SP_800_171_03.08.03" rel="incorporated_into" />
         </control>
         <control id="SP_800_171_03.07.04" class="requirement">
             <title>Maintenance Tools</title>
@@ -6113,7 +6113,7 @@
             <title>03.08.06</title>
             <prop name="sort-id" value="03.08.06" />
             <prop name="status" value="withdrawn" />
-            <link href="03.13.08" rel="incorporated_into" />
+            <link href="#SP_800_171_03.13.08" rel="incorporated_into" />
         </control>
         <control id="SP_800_171_03.08.07" class="requirement">
             <title>Media Use</title>
@@ -6211,7 +6211,7 @@
             <title>03.08.08</title>
             <prop name="sort-id" value="03.08.08" />
             <prop name="status" value="withdrawn" />
-            <link href="03.08.07" rel="incorporated_into" />
+            <link href="#SP_800_171_03.08.07" rel="incorporated_into" />
         </control>
         <control id="SP_800_171_03.08.09" class="requirement">
             <title>System Backup – Cryptographic Protection</title>
@@ -6718,19 +6718,19 @@
             <title>03.10.03</title>
             <prop name="sort-id" value="03.10.03" />
             <prop name="status" value="withdrawn" />
-            <link href="03.10.07" rel="incorporated_into" />
+            <link href="#SP_800_171_03.10.07" rel="incorporated_into" />
         </control>
         <control id="SP_800_171_03.10.04" class="requirement">
             <title>03.10.04</title>
             <prop name="sort-id" value="03.10.04" />
             <prop name="status" value="withdrawn" />
-            <link href="03.10.07" rel="incorporated_into" />
+            <link href="#SP_800_171_03.10.07" rel="incorporated_into" />
         </control>
         <control id="SP_800_171_03.10.05" class="requirement">
             <title>03.10.05</title>
             <prop name="sort-id" value="03.10.05" />
             <prop name="status" value="withdrawn" />
-            <link href="03.10.07" rel="incorporated_into" />
+            <link href="#SP_800_171_03.10.07" rel="incorporated_into" />
         </control>
         <control id="SP_800_171_03.10.06" class="requirement">
             <title>Alternate Work Site</title>
@@ -7254,7 +7254,7 @@
             <title>03.11.03</title>
             <prop name="sort-id" value="03.11.03" />
             <prop name="status" value="withdrawn" />
-            <link href="03.11.02" rel="incorporated_into" />
+            <link href="#SP_800_171_03.11.02" rel="incorporated_into" />
         </control>
         <control id="SP_800_171_03.11.04" class="requirement">
             <title>Risk Response</title>
@@ -7565,7 +7565,7 @@
             <title>03.12.04</title>
             <prop name="sort-id" value="03.12.04" />
             <prop name="status" value="withdrawn" />
-            <link href="03.15.02" rel="incorporated_into" />
+            <link href="#SP_800_171_03.15.02" rel="incorporated_into" />
         </control>
         <control id="SP_800_171_03.12.05" class="requirement">
             <title>Information Exchange</title>
@@ -7810,13 +7810,13 @@
             <title>03.13.03</title>
             <prop name="sort-id" value="03.13.03" />
             <prop name="status" value="withdrawn" />
-            <link href="03.01.01" rel="addressed_by" />
-            <link href="03.01.02" rel="addressed_by" />
-            <link href="03.01.03" rel="addressed_by" />
-            <link href="03.01.04" rel="addressed_by" />
-            <link href="03.01.05" rel="addressed_by" />
-            <link href="03.01.06" rel="addressed_by" />
-            <link href="03.01.07" rel="addressed_by" />
+            <link href="#SP_800_171_03.01.01" rel="addressed_by" />
+            <link href="#SP_800_171_03.01.02" rel="addressed_by" />
+            <link href="#SP_800_171_03.01.03" rel="addressed_by" />
+            <link href="#SP_800_171_03.01.04" rel="addressed_by" />
+            <link href="#SP_800_171_03.01.05" rel="addressed_by" />
+            <link href="#SP_800_171_03.01.06" rel="addressed_by" />
+            <link href="#SP_800_171_03.01.07" rel="addressed_by" />
         </control>
         <control id="SP_800_171_03.13.04" class="requirement">
             <title>Information in Shared System Resources</title>
@@ -7883,7 +7883,7 @@
             <title>03.13.05</title>
             <prop name="sort-id" value="03.13.05" />
             <prop name="status" value="withdrawn" />
-            <link href="03.13.01" rel="incorporated_into" />
+            <link href="#SP_800_171_03.13.01" rel="incorporated_into" />
         </control>
         <control id="SP_800_171_03.13.06" class="requirement">
             <title>Network Communications – Deny by Default – Allow by Exception</title>
@@ -7944,9 +7944,9 @@
             <title>03.13.07</title>
             <prop name="sort-id" value="03.13.07" />
             <prop name="status" value="withdrawn" />
-            <link href="03.01.12" rel="addressed_by" />
-            <link href="03.04.02" rel="addressed_by" />
-            <link href="03.04.06" rel="addressed_by" />
+            <link href="#SP_800_171_03.01.12" rel="addressed_by" />
+            <link href="#SP_800_171_03.04.02" rel="addressed_by" />
+            <link href="#SP_800_171_03.04.06" rel="addressed_by" />
         </control>
         <control id="SP_800_171_03.13.08" class="requirement">
             <title>Transmission and Storage Confidentiality</title>
@@ -8466,7 +8466,7 @@
             <title>03.13.16</title>
             <prop name="sort-id" value="03.13.16" />
             <prop name="status" value="withdrawn" />
-            <link href="03.13.08" rel="incorporated_into" />
+            <link href="#SP_800_171_03.13.08" rel="incorporated_into" />
         </control>
     </group>
     <group id="SP_800_171_03.14" class="family">
@@ -8793,13 +8793,13 @@
             <title>03.14.04</title>
             <prop name="sort-id" value="03.14.04" />
             <prop name="status" value="withdrawn" />
-            <link href="03.14.02" rel="incorporated_into" />
+            <link href="#SP_800_171_03.14.02" rel="incorporated_into" />
         </control>
         <control id="SP_800_171_03.14.05" class="requirement">
             <title>03.14.05</title>
             <prop name="sort-id" value="03.14.05" />
             <prop name="status" value="withdrawn" />
-            <link href="03.14.02" rel="addressed_by" />
+            <link href="#SP_800_171_03.14.02" rel="addressed_by" />
         </control>
         <control id="SP_800_171_03.14.06" class="requirement">
             <title>System Monitoring</title>
@@ -8933,7 +8933,7 @@
             <title>03.14.07</title>
             <prop name="sort-id" value="03.14.07" />
             <prop name="status" value="withdrawn" />
-            <link href="03.14.06" rel="incorporated_into" />
+            <link href="#SP_800_171_03.14.06" rel="incorporated_into" />
         </control>
         <control id="SP_800_171_03.14.08" class="requirement">
             <title>Information Management and Retention</title>
