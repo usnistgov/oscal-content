@@ -12750,7 +12750,7 @@
       <param id="au-2_prm_2">
         <prop name="aggregates" ns="http://csrc.nist.gov/ns/rmf" value="au-02_odp.02"/>
         <prop name="aggregates" ns="http://csrc.nist.gov/ns/rmf" value="au-02_odp.03"/>
-        <label>organization-defined event types (subset of the event types defined in <a href="#au-2_smt.a">AU-2a.</a>) along with the frequency of (or situation requiring) logging for each identified event type</label>
+        <label>organization-defined event types (subset of the event types defined in AU-2a.) along with the frequency of (or situation requiring) logging for each identified event type</label>
       </param>
       <param id="au-02_odp.01">
         <prop name="alt-identifier" value="au-2_prm_1"/>
